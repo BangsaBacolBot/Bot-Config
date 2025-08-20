@@ -1,0 +1,34 @@
+{
+  "badwords": [
+    "tolol",
+    "goblok",
+    "anjing",
+    "babi",
+    "bangsat",
+    "kontol",
+    "memek",
+    "jancok",
+    "ngentot",
+    "pepek",
+    "pler",
+    "pler",
+    "asu",
+    "kampret",
+    "keparat",
+    "lonte",
+    "pelacur",
+    "sundal",
+    "tai",
+    "setan",
+    "iblis"
+  ],
+  "allowed_domains": [
+    "t.me",
+    "trakteer.id",
+    "telegra.ph",
+    "github.com",
+    "gitlab.com",
+    "youtube.com",
+    "youtu.be"
+  ]
+}
